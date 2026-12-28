@@ -14,6 +14,8 @@
 [![Backend](https://img.shields.io/badge/Backend-MAJU__back-000d24?style=for-the-badge&logo=github)](https://github.com/Kosta-Final-1/MAJU_back)
 &nbsp;
 [![Frontend](https://img.shields.io/badge/Frontend-MAJU__front-000d24?style=for-the-badge&logo=github)](https://github.com/Kosta-Final-1/MAJU_front)
+&nbsp;
+[![Notion](https://img.shields.io/badge/Notion-프로젝트_문서-000000?style=for-the-badge&logo=notion)](https://app.notion.com/p/KOSTA-FINAL-1-cde09a43472e8398a2f601a85b750b56)
 
 </div>
 
@@ -196,13 +198,15 @@ flowchart LR
 
 ## 📚 7. 문서 자료
 
+> 기획 · 설계 문서는 팀 [Notion](https://app.notion.com/p/KOSTA-FINAL-1-cde09a43472e8398a2f601a85b750b56)에 모아 두었습니다.
+
 | 문서 | 링크 |
 |---|---|
-| 📝 프로젝트 기획서 | [링크] |
-| 📋 요구사항 명세서 | [링크] |
-| 🗂 ERD | [링크] |
+| 📝 프로젝트 기획서 | [Notion](https://app.notion.com/p/KOSTA-FINAL-1-cde09a43472e8398a2f601a85b750b56) |
+| 📋 요구사항 명세서 | [Notion](https://app.notion.com/p/KOSTA-FINAL-1-cde09a43472e8398a2f601a85b750b56) |
+| 🗂 ERD | [Notion](https://app.notion.com/p/KOSTA-FINAL-1-cde09a43472e8398a2f601a85b750b56) |
 | 🔌 API 명세서 | [API 작성 양식](https://github.com/Kosta-Final-1/MAJU_back/blob/main/docs/api-spec-format.md) · [Bruno 컬렉션](https://github.com/Kosta-Final-1/MAJU_back/tree/main/docs/bruno) |
-| 🖼 화면 설계서 | [링크] |
+| 🖼 화면 설계서 | [Notion](https://app.notion.com/p/KOSTA-FINAL-1-cde09a43472e8398a2f601a85b750b56) |
 | 🧑‍💻 BE 코드 컨벤션 | [be-code-convention.md](https://github.com/Kosta-Final-1/MAJU_back/blob/main/docs/be-code-convention.md) |
 | 🧑‍🎨 FE 코드 컨벤션 | [fe-code-convention.md](https://github.com/Kosta-Final-1/MAJU_front/blob/main/docs/fe-code-convention.md) |
 | 📈 모니터링 | [monitoring/README.md](https://github.com/Kosta-Final-1/MAJU_back/blob/main/monitoring/README.md) |
